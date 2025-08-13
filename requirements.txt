@@ -1,3 +1,4 @@
+pandas
 robotframework
 robotframework-browser
 robotframework-datadriver

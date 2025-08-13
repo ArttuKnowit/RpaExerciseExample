@@ -1,4 +1,0 @@
-﻿*** Test Cases ***;${job_title};${job_description};${hiring_department};${education_level};${posting_start_date};${posting_end_date};${remote};${job_type}
-HR;Training and Development Specialist;The responsibility of this role is to come up with structured programmes to meet the learning needs of employees.;Human Resource;Diploma;12/10/2021;30/11/2021;No;Full-time
-Engineering;Senior Software Engineer;This role participates in the full software development life cycle of internal enterprise applications.;Engineering;Degree;15/10/2021;14/11/2021;Yes;Full-time/Permanent
-Finance;Accountant;The responsibility of this role is to provide the full spectrum of accounting support to the Head of Finance.;Finance;Degree;24/11/2021;23/12/2021;No;Part-time/Temp

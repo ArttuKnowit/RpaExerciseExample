@@ -3,13 +3,13 @@ Documentation    This suite is for the initial task of
 ...    adding the job postings to the system
 
 Library     String
-Library     DataDriver    datatable.csv    delimiter=;
+Library     DataDriver    datadriver_tasks.csv    delimiter=;
 Resource    rpa_exercise.resource
 
-Test Template      Add One Job
+Task Template      Add One Job
 
 
-*** Test Cases ***
+*** Tasks ***
 Add Job    job_title    job_description
 ...    hiring_department    education_level    posting_start_date
 ...    posting_end_date   remote    job_type

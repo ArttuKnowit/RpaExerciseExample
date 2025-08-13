@@ -8,7 +8,7 @@ Resource    rpa_exercise.resource
 Variables    locators.py
 
 
-*** Test Cases ***
+*** Tasks ***
 Determine Applicants For All Jobs
     ${buttons}=    Get Element Count    ${VIEW_APPLICANT_LIST_LINK}
     FOR    ${button}    IN RANGE    ${buttons}
@@ -17,7 +17,7 @@ Determine Applicants For All Jobs
         TRY
             Click    //*[contains(text(),"Back to list")]
         EXCEPT
-            Wait For Elements State    //h2[contains(text(9,"Congratulations"))]    ==    visible
+            Wait For Elements State    //h2[contains(text(),"Congratulations")]    visible
         END
     END
 

@@ -1,5 +1,6 @@
 *** Settings ***
 Library     Browser
+Library    CustomLibrary.py
 Resource    common_vars.resource
 Variables    locators.py
 
@@ -16,8 +17,13 @@ Login To Page
     Click    ${LOGIN_BUTTON}
 
 Suite Setup Task
+    Get Execution Data
     Open Task Page
     Login To Page    ${USERNAME}    ${PASSWORD}
 
 Suite Teardown Task
     Close Browser
+
+Get Execution Data
+    Download CSV
+    Transform CSV    datatable.csv    datadriver_tasks.csv
